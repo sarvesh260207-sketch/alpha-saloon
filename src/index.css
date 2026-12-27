@@ -136,9 +136,10 @@ section#about img:hover { transform: scale(1.035); }
 #gallery button:hover img { transform: scale(1.04); }
 #gallery > div > div:first-child { border-color: rgb(33 25 22 / .13); }
 
-#reviews { background: #EEE8E0 !important; color: var(--alpha-ink) !important; }
-#reviews h2, #reviews h3 { color: var(--alpha-ink) !important; }
-#reviews [class*="bg-[#0A0A0C]"], #reviews [class*="bg-[#0E1E33]"] { background: #30231F !important; }
+#reviews { background: linear-gradient(125deg, #30231F 0%, #211916 70%, #3B2924 100%) !important; color: #F8F5F0 !important; }
+#reviews h2, #reviews h3 { color: #F8F5F0 !important; }
+#reviews [class*="bg-[#0A0A0C]"], #reviews [class*="bg-[#0E1E33]"] { background: #49352E !important; border-radius: 4px; }
+#reviews [class*="border-[#C48F5A]"] { border-color: rgb(208 161 126 / .32) !important; }
 
 #contact > div > div:last-child iframe {
   min-height: 440px;
