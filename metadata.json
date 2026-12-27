@@ -1,0 +1,6 @@
+{
+  "name": "Alpha Unisex Beauty Salon — Chromepet",
+  "description": "High-contrast luxury hair, skin, spa, and bridal studio in Bharathipuram, Chromepet, Chennai. Explore services and book your appointment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
